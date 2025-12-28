@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Nossa História</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #0f2a3d;
+            color: #ffffff;
+        }
+
+        header {
+            padding: 60px 20px;
+            text-align: center;
+            background: linear-gradient(180deg, #0f2a3d, #163d59);
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        header p {
+            font-size: 1.15em;
+            max-width: 750px;
+            margin: auto;
+            color: #dbe7f0;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 50px 20px;
+        }
+
+        .galeria {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .galeria img {
+            width: 100%;
+            height: 340px;
+            object-fit: cover;
+            border-radius: 16px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.35);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .galeria img:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 45px rgba(0,0,0,0.45);
+        }
+
+        .mensagem {
+            background: #f5f2ed;
+            color: #2b2b2b;
+            margin-top: 60px;
+            padding: 50px 30px;
+            border-radius: 20px;
+            text-align: center;
+        }
+
+        .mensagem h2 {
+            font-size: 2.2em;
+            margin-bottom: 20px;
+            color: #163d59;
+        }
+
+        .mensagem p {
+            font-size: 1.15em;
+            line-height: 1.8;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 15px;
+            font-size: 0.9em;
+            color: #b9cbd9;
+            background: #0f2a3d;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2.2em;
+            }
+
+            .galeria img {
+                height: 280px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Nossa História</h1>
+    <p>
+        Alguns momentos merecem ser guardados para sempre.
+        Aqui estão pequenos capítulos do nosso amor.
+    </p>
+</header>
+
+<div class="container">
+
+    <section class="galeria">
+        <img src="foto1.jpeg" alt="Momento especial">
+        <img src="foto2.jpeg" alt="Nosso carinho">
+        <img src="foto3.jpeg" alt="Nosso sorriso">
+    </section>
+
+    <section class="mensagem">
+        <h2>Para você</h2>
+        <p>
+            Estar ao seu lado é sentir paz, cuidado e certeza.
+            Cada detalhe, cada gesto e cada sorriso seu fazem
+            tudo valer a pena. Que nossa história continue sendo
+            escrita com amor, respeito e companheirismo, todos os dias.
+        </p>
+    </section>
+
+</div>
+
+<footer>
+    Feito com carinho 🤍
+</footer>
+
+</body>
+</html>
